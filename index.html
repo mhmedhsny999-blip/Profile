@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Profile — Mohamed Hosny Korish</title>
+  <style>
+    body {font-family: Arial, Helvetica, sans-serif; background: #f5f7fb; margin: 0; padding: 24px; color: #111;}
+    .container {max-width: 900px; margin: auto; background: white; border-radius: 12px; box-shadow: 0 4px 16px rgba(0,0,0,0.1); padding: 24px;}
+    header {display: flex; align-items: center; gap: 20px;}
+    img {width: 160px; height: 160px; border-radius: 8px; object-fit: cover; border: 3px solid #ddd;}
+    h1 {margin: 0; color: #cc0000;}
+    h2 {color: #cc0000; border-bottom: 2px solid #cc0000; padding-bottom: 6px; margin-top: 30px;}
+    .info {margin-top: 8px; font-size: 16px;}
+    table {width: 100%; border-collapse: collapse; margin-top: 16px;}
+    th, td {border: 1px solid #ccc; padding: 8px 12px; text-align: left;}
+    th {background: #cc0000; color: white;}
+    tr:nth-child(even) {background: #f2f5fb;}
+    a {color: #cc0000; text-decoration: none;}
+    a:hover {text-decoration: underline;}
+    .footer {margin-top: 20px; text-align: right;}
+    @media print {
+      body {background: white;}
+      .container {box-shadow: none;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="image/profile.jpg" alt="Mohamed Hosny Photo">
+      <div>
+        <h1>Mohamed Hosny Korish</h1>
+        <p class="info">Student ID: <strong>23101460</strong></p>
+        <p class="info">Department: <strong>Computer Science</strong></p>
+        <p class="info">Level:  <strong> 3</strong></p>
+      </div>
+    </header>
+
+    <h2>Registered Courses</h2>
+    <table>
+      <tr><th>#</th><th>Course</th><th>Code</th></tr>
+      <tr><td>1</td><td>Machine Learning</td><td>AI221</td></tr>
+      <tr><td>2</td><td>Software Engineering</td><td>CSE301</td></tr>
+      <tr><td>3</td><td>Introduction to Artificial Intelligence</td><td>AI101</td></tr>
+      <tr><td>4</td><td>Probability and Statistics</td><td>STA210</td></tr>
+      <tr><td>5</td><td>Data Structures and Algorithms</td><td>CSE111</td></tr>
+      <tr><td>6</td><td>Database Systems</td><td>CSE221</td></tr>
+      <tr><td>7</td><td>Linear Algebra</td><td>MAT201</td></tr>
+
+    </table>
+
+    <div class="footer">
+      <p>Visit <a href="https://www.aiu.edu.eg" target="_blank">AIU Website</a></p>
+    </div>
+  </div>
+</body>
+</html>
